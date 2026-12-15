@@ -1,0 +1,67 @@
+name: "Project Zero"
+services:
+  web:
+    build: .
+    container_name: project-zero-php
+    volumes: 
+      - ../backend:/var/www/api:z
+      - ../frontend:/var/www/frontend:z
+
+  nginx:
+    image: nginx:alpine
+    container_name: nginx-zero
+    restart: unless-stopped
+    depends_on:
+      - web
+    ports:
+      - "8000:80"
+      # - "443:443"
+    volumes:
+      - ../backend:/var/www/api:z
+      - ../frontend:/var/www/frontend:z
+      - ../nginx/conf.d/zero.conf:/etc/nginx/conf.d/default.conf:z
+
+  valkey:
+    image: 'valkey/valkey:latest'
+    container_name: valkey
+    volumes:
+      - ../valkey:/data:z
+    healthcheck:
+      test: ["CMD", "valkey-cli", "ping"]
+      retries: 3
+      timeout: 5s
+
+
+  redisinsight:
+    image: docker.io/redis/redisinsight:latest
+    container_name: redisinsight
+    restart: unless-stopped
+    ports:
+      - "5540:5540"
+    volumes:
+      - ../redisinsight:/data:U,Z
+
+
+  # queue:
+  #   image: project-zero-php
+  #   container_name: queue-zero
+  #   working_dir: /var/www/api
+  #   command: php artisan queue:listen --tries=3
+  #   restart: unless-stopped
+  #   depends_on:
+  #     - web
+  #     - valkey
+  #   volumes:
+  #     - ../backend:/var/www/api:z
+
+  # reverb:
+  #   image: project-zero-php
+  #   container_name: reverb-zero
+  #   working_dir: /var/www/api
+  #   command: php artisan reverb:start --host=0.0.0.0 --port=8080
+  #   restart: unless-stopped
+  #   depends_on:
+  #     - web
+  #     - valkey
+  #   volumes:
+  #     - ../backend:/var/www/api:z
