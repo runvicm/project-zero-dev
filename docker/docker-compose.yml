@@ -2,7 +2,7 @@ name: "Project Zero"
 services:
   web:
     build: .
-    container_name: project-zero-php
+    container_name: project-zero-web
     volumes: 
       - ../backend:/var/www/api:z
       - ../frontend:/var/www/frontend:z

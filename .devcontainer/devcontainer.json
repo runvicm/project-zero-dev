@@ -1,6 +1,11 @@
 {
   "name": "Project ZERO",
-  "dockerComposeFile": "../docker/docker-compose.yml",
+  // "dockerComposeFile": "../docker/docker-compose.yml",
+  "dockerComposeFile": [
+    "../docker/docker-compose.yml",
+    "../docker/docker-compose.local.yml"
+  ],
+  "initializeCommand": "test -f docker/docker-compose.local.yml || echo 'services: {}' > docker/docker-compose.local.yml",
   "service": "web",
   "workspaceFolder": "/var/www",
   "customizations": {

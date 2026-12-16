@@ -23,3 +23,9 @@ redisinsight/*
 .DS_Store
 Thumbs.db
  
+
+# ─── Local Files ─────────────────────────────────────────
+HELP.md
+docker/docker-compose.local.yml
+ollama_data
+.devcontainer/continue-config.yaml
