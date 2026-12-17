@@ -26,6 +26,7 @@ Thumbs.db
 
 # ─── Local Files ─────────────────────────────────────────
 HELP.md
+TODO.md
 docker/docker-compose.local.yml
 ollama_data
 .devcontainer/continue-config.yaml

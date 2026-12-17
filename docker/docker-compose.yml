@@ -4,8 +4,8 @@ services:
     build: .
     container_name: project-zero-web
     volumes: 
-      - ../backend:/var/www/api:z
-      - ../frontend:/var/www/frontend:z
+      - ../backend:/var/www/zero/api:z
+      - ../frontend:/var/www/zero/frontend:z
 
   nginx:
     image: nginx:alpine
@@ -17,8 +17,8 @@ services:
       - "8000:80"
       # - "443:443"
     volumes:
-      - ../backend:/var/www/api:z
-      - ../frontend:/var/www/frontend:z
+      - ../backend:/var/www/zero/api:z
+      - ../frontend:/var/www/zero/frontend:z
       - ../nginx/conf.d/zero.conf:/etc/nginx/conf.d/default.conf:z
 
   valkey:
@@ -45,23 +45,23 @@ services:
   # queue:
   #   image: project-zero-php
   #   container_name: queue-zero
-  #   working_dir: /var/www/api
+  #   working_dir: /var/www/zero/api
   #   command: php artisan queue:listen --tries=3
   #   restart: unless-stopped
   #   depends_on:
   #     - web
   #     - valkey
   #   volumes:
-  #     - ../backend:/var/www/api:z
+  #     - ../backend:/var/www/zero/api:z
 
   # reverb:
   #   image: project-zero-php
   #   container_name: reverb-zero
-  #   working_dir: /var/www/api
+  #   working_dir: /var/www/zero/api
   #   command: php artisan reverb:start --host=0.0.0.0 --port=8080
   #   restart: unless-stopped
   #   depends_on:
   #     - web
   #     - valkey
   #   volumes:
-  #     - ../backend:/var/www/api:z
+  #     - ../backend:/var/www/zero/api:z
