@@ -12,6 +12,7 @@ valkey/*
 !valkey/.gitkeep
 redisinsight/*
 !redisinsight/.gitkeep
+frontend/.pnpm-store
  
 # ─── Logs ────────────────────────────────────────────────
 *.log
