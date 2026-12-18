@@ -1,0 +1,100 @@
+@import 'tailwindcss' source('.');
+
+[data-mantine-color-scheme='light'] {
+  --bg: oklch(97.2% 0.016 300);
+  --bg-veil: oklch(99% 0.008 300 / 0.84);
+  --paper: oklch(99.3% 0.006 300);
+  --paper-2: oklch(95.4% 0.024 300);
+  --line: oklch(87% 0.038 300);
+  --line-soft: oklch(92% 0.026 300);
+  --ink: oklch(32% 0.05 300);
+  --ink-soft: oklch(54% 0.04 300);
+  --primary: oklch(58% 0.15 285);
+  --primary-wash: oklch(94% 0.045 285);
+  --primary-on: oklch(99% 0.01 285);
+  --secondary: oklch(68% 0.13 340);
+  --secondary-wash: oklch(95% 0.045 340);
+  --secondary-on: oklch(28% 0.07 335);
+  --alt: oklch(66% 0.11 245);
+  --alt-wash: oklch(95% 0.035 245);
+  --mint: oklch(70% 0.11 220);
+  --danger: oklch(58% 0.195 27);
+  --danger-wash: oklch(95% 0.035 27);
+  --success: oklch(62% 0.15 150);
+  --success-wash: oklch(95% 0.045 150);
+  --warning: oklch(78% 0.15 80);
+  --warning-wash: oklch(96% 0.05 85);
+  --board: oklch(30% 0.05 285);
+  --board-ink: oklch(94% 0.02 300);
+  --board-frame: oklch(55% 0.05 300);
+  --shadow: 0 1px 0 oklch(88% 0.04 300), 0 10px 28px oklch(65% 0.08 290 / 0.18);
+  --ring: oklch(58% 0.15 285 / 0.42);
+  --grain: oklch(88% 0.05 300 / 0.32);
+  --crest: '蘭';
+  color-scheme: light;
+}
+
+[data-mantine-color-scheme='dark'] {
+  --bg: oklch(15% 0.035 290);
+  --bg-veil: oklch(18% 0.038 290 / 0.86);
+  --paper: oklch(20% 0.04 288);
+  --paper-2: oklch(24% 0.046 286);
+  --line: oklch(33% 0.055 285);
+  --line-soft: oklch(27% 0.046 286);
+  --ink: oklch(93% 0.02 290);
+  --ink-soft: oklch(70% 0.04 290);
+  --primary: oklch(68% 0.16 280);
+  --primary-wash: oklch(27% 0.07 280);
+  --primary-on: oklch(15% 0.03 280);
+  --secondary: oklch(72% 0.15 345);
+  --secondary-wash: oklch(29% 0.06 345);
+  --secondary-on: oklch(16% 0.04 345);
+  --alt: oklch(72% 0.12 240);
+  --alt-wash: oklch(27% 0.05 240);
+  --mint: oklch(76% 0.11 215);
+  --danger: oklch(63% 0.22 25);
+  --danger-wash: oklch(28% 0.08 25);
+  --success: oklch(72% 0.15 150);
+  --success-wash: oklch(27% 0.06 150);
+  --warning: oklch(82% 0.15 85);
+  --warning-wash: oklch(30% 0.06 85);
+  --board: oklch(24% 0.05 285);
+  --board-ink: oklch(90% 0.03 290);
+  --board-frame: oklch(42% 0.06 300);
+  --shadow: 0 1px 0 oklch(28% 0.06 285), 0 18px 40px oklch(6% 0.03 285 / 0.6);
+  --ring: oklch(68% 0.16 280 / 0.48);
+  --grain: oklch(38% 0.06 285 / 0.28);
+  --crest: '夜';
+  color-scheme: dark;
+}
+
+/* 
+  Global color override
+*/
+:root[data-mantine-color-scheme='light'] {
+  --mantine-color-body: var(--bg);
+  --mantine-color-text: var(--ink);
+  /* --xs: 10px;
+  --sm: 12px;
+  --md: 16px;
+  --lg: 20px;
+  --xl: 32px;
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-xl: 28px; */
+}
+
+:root[data-mantine-color-scheme='dark'] {
+  --mantine-color-body: var(--bg);
+  --mantine-color-text: var(--ink);
+  /* --xs: 10px;
+  --sm: 12px;
+  --md: 16px;
+  --lg: 20px;
+  --xl: 32px;
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-xl: 28px; */
+}
