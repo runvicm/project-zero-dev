@@ -71,30 +71,20 @@
 /* 
   Global color override
 */
-:root[data-mantine-color-scheme='light'] {
-  --mantine-color-body: var(--bg);
-  --mantine-color-text: var(--ink);
-  /* --xs: 10px;
-  --sm: 12px;
-  --md: 16px;
-  --lg: 20px;
-  --xl: 32px;
-  --r-sm: 6px;
-  --r-md: 12px;
-  --r-lg: 20px;
-  --r-xl: 28px; */
+:root {
+  --xs: 0.625rem;
+  --sm: 0.75rem;
+  --md: 1rem;
+  --lg: 1.25rem;
+  --xl: 2rem;
+  --r-sm: 0.375rem;
+  --r-md: 0.75rem;
+  --r-lg: 1.25rem;
+  --r-xl: 1.75rem;
 }
 
+:root[data-mantine-color-scheme='light'],
 :root[data-mantine-color-scheme='dark'] {
   --mantine-color-body: var(--bg);
   --mantine-color-text: var(--ink);
-  /* --xs: 10px;
-  --sm: 12px;
-  --md: 16px;
-  --lg: 20px;
-  --xl: 32px;
-  --r-sm: 6px;
-  --r-md: 12px;
-  --r-lg: 20px;
-  --r-xl: 28px; */
 }

@@ -9,6 +9,7 @@ import {
 // import cardClasses from './card.module.css';
 // import buttonClasses from './button.module.css';
 // import titleClasses from './title.module.css';
+import titleClasses from './Title.module.css';
 
 const byVariant =
   (classes: Record<string, string>) =>
@@ -24,6 +25,9 @@ export const theme = createTheme({
     fontWeight: '700',
   },
   components: {
+    Title: Title.extend({
+      classNames: titleClasses,
+    }),
     // Card: Card.extend({
     //   defaultProps: { variant: 'primary' },
     //   classNames: byVariant(cardClasses),
