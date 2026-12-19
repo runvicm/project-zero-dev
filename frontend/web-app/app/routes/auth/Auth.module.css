@@ -81,14 +81,20 @@
 
 .subtitle {
   margin-top: var(--xs);
-  font-size: 0.75rem; /* what size="xs" gave you */
+  font-size: var(--md); /* what size="xs" gave you */
   line-height: 1.5;
-  color: var(--mantine-color-dimmed);
+  color: var(--primary);
+}
+
+.header {
+  flex-wrap: nowrap;
+  gap: var(--mantine-spacing-sm);
+  justify-content: space-between;
 }
 
 .notesMobile {
   display: block; /* mobile: visible */
-  font-size: 0.75rem;
+  font-size: var(--md);
   color: var(--ink-soft);
 
   & summary {

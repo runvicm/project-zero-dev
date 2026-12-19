@@ -1,0 +1,35 @@
+.icon {
+  width: 22px;
+  height: 22px;
+}
+
+.dark {
+  @mixin dark {
+    display: none;
+  }
+
+  @mixin light {
+    display: block;
+    color: var(--mantine-color-indigo-6); /* moon in light mode */
+  }
+}
+
+.light {
+  @mixin light {
+    display: none;
+  }
+
+  @mixin dark {
+    display: block;
+    color: var(--mantine-color-yellow-4); /* sun in dark mode */
+  }
+}
+
+.button {
+  background-color: transparent;
+  border: 1px solid var(--mantine-color-default-border);
+}
+
+.button:hover {
+  background-color: var(--mantine-color-default-hover);
+}

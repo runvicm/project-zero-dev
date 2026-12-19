@@ -4,16 +4,18 @@ import { Outlet } from 'react-router';
 import classes from './Auth.module.css';
 import { SITE_TEXT } from '~/lib/text/sites';
 import { AlphaNotes } from './_components/AlphaNotes';
+import { ThemeToogle } from '~/_components/ThemeToggle';
 
 export default function LoginLayout() {
   return (
     <Flex className={classes.root}>
       <Box className={classes.body}>
-        <Group wrap="nowrap" gap="sm">
+        <Group className={classes.header}>
           <Box>
             <Title>{SITE_TEXT.name}</Title>
             <Text className={classes.subtitle}>{SITE_TEXT.subtitle}</Text>
           </Box>
+          <ThemeToogle />
         </Group>
 
         <details className={classes.notesMobile}>
