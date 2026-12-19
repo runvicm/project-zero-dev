@@ -2,6 +2,8 @@ import { Box, Center, Flex, Group, Text, Title } from '@mantine/core';
 
 import { Outlet } from 'react-router';
 import classes from './Auth.module.css';
+import { SITE_TEXT } from '~/lib/text/sites';
+import { AlphaNotes } from './_components/AlphaNotes';
 
 export default function LoginLayout() {
   return (
@@ -9,29 +11,23 @@ export default function LoginLayout() {
       <Box className={classes.body}>
         <Group wrap="nowrap" gap="sm">
           <Box>
-            <Title>PRJ // ZERO</Title>
-            <Text className={classes.subtitle}>
-              This is a demo project for Zero
-            </Text>
+            <Title>{SITE_TEXT.name}</Title>
+            <Text className={classes.subtitle}>{SITE_TEXT.subtitle}</Text>
           </Box>
         </Group>
 
         <details className={classes.notesMobile}>
-          <summary>Alpha version</summary>
+          <summary>{SITE_TEXT.alpha.title}</summary>
           <ul>
-            <li>Currently in version alpha</li>
-            <li>Features may change or break</li>
-            <li>Check back soon</li>
+            <AlphaNotes />
           </ul>
         </details>
 
         <ul className={classes.notes}>
-          <li>Currently in version alpha</li>
-          <li>Features may change or break</li>
-          <li>Check back soon</li>
+          <AlphaNotes />
         </ul>
 
-        <footer className={classes.footer}>© 2026 PRJ // ZERO</footer>
+        <footer className={classes.footer}>{SITE_TEXT.footer.copyright}</footer>
       </Box>
 
       <Center flex={1} p="xs">
