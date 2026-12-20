@@ -7,8 +7,7 @@ import {
 } from '@mantine/core';
 
 // import cardClasses from './card.module.css';
-// import buttonClasses from './button.module.css';
-// import titleClasses from './title.module.css';
+import buttonClasses from './button.module.css';
 import titleClasses from './Title.module.css';
 
 const byVariant =
@@ -28,13 +27,13 @@ export const theme = createTheme({
     Title: Title.extend({
       classNames: titleClasses,
     }),
+    Button: Button.extend({
+      defaultProps: { variant: 'primary', size: 'lg' },
+      classNames: byVariant(buttonClasses),
+    }),
     // Card: Card.extend({
     //   defaultProps: { variant: 'primary' },
     //   classNames: byVariant(cardClasses),
-    // }),
-    // Button: Button.extend({
-    //   defaultProps: { variant: 'primary', size: 'lg' },
-    //   classNames: byVariant(buttonClasses),
     // }),
     // Title: Title.extend({
     //   defaultProps: { variant: 'primary' },

@@ -1,0 +1,70 @@
+.primary {
+  border: 1px solid var(--primary);
+  background: var(--primary);
+  color: var(--primary-on);
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: var(--md);
+  cursor: pointer;
+  width: 100%;
+  display: block;
+
+  &:hover {
+    background: var(--primary);
+    color: var(--primary-on);
+    filter: brightness(1.06);
+  }
+}
+
+.secondary {
+  border: 1px solid var(--secondary);
+  background: transparent;
+  color: var(--secondary);
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: var(--md);
+  cursor: pointer;
+  width: 100%;
+  display: block;
+
+  &:hover {
+    background: var(--secondary-wash);
+    color: var(--secondary);
+  }
+}
+
+.back {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  border-radius: 999px;
+  /* padding: var(--xs) var(--md); */
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--paper-2);
+    color: var(--ink);
+  }
+}
+
+.bottomnav {
+  color: var(--primary);
+}
+
+/* .primary.ghost {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line);
+}
+.primary.gold {
+  background: var(--secondary);
+  border-color: var(--secondary);
+  color: var(--secondary-on);
+}
+
+.primary.sm {
+  padding: 3px var(--sm);
+  font-size: 12px;
+} */
