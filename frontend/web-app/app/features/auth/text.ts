@@ -22,9 +22,32 @@ export const AUTH_TEXT = {
     buttonLabel: 'Sign in',
   },
 
-  create: {
+  signupPrompt: {
     message: 'Dont have an account?  ',
     label: 'Create one',
     warning: 'Demo accounts may be wiped',
+  },
+
+  register: {
+    title: 'Register',
+    subtitle: 'Create your account',
+
+    username: {
+      label: 'Username',
+      description: '3-20 characters: lowercase letters, numbers, underscore.',
+      placeholder: 'e.g. john_doe',
+    },
+
+    password: {
+      label: 'Password',
+      description:
+        '8-20 characters: lowercase letters, numbers, special characters.',
+    },
+
+    password_confirmation: {
+      label: 'Confirm Password',
+      description:
+        '8-20 characters: lowercase letters, numbers, special characters.',
+    },
   },
 };

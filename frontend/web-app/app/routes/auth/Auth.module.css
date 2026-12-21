@@ -81,7 +81,7 @@
 
 .subtitle {
   margin-top: var(--xs);
-  font-size: var(--md); /* what size="xs" gave you */
+  font-size: var(--md);
   line-height: 1.5;
   color: var(--primary);
 }

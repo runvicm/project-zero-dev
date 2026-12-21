@@ -21,7 +21,7 @@
   }
 }
 
-.loginHeader {
+.header {
   padding-top: var(--xs);
   padding-bottom: var(--xs);
   padding-left: var(--lg);

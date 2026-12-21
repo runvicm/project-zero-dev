@@ -1,5 +1,5 @@
-import React from 'react';
+import RegisterForm from '~/features/auth/components/register/RegisterForm';
 
 export default function Register() {
-  return <div>register</div>;
+  return <RegisterForm />;
 }

@@ -12,8 +12,8 @@ import {
   Title,
 } from '@mantine/core';
 import { useForm } from '@mantine/form';
-import { AUTH_TEXT } from '../text';
-import classes from './LoginForm.module.css';
+import { AUTH_TEXT } from '../../text';
+import classes from '../shared/AuthForm.module.css';
 import { Link } from 'react-router';
 
 export default function LoginForm() {
@@ -37,9 +37,9 @@ export default function LoginForm() {
   return (
     <Box className={classes.box}>
       <Card className={classes.auth}>
-        <Card.Section className={classes.loginHeader} withBorder inheritPadding>
+        <Card.Section className={classes.header} withBorder inheritPadding>
           <Title order={3}>{AUTH_TEXT.login.title}</Title>
-          <Text>{AUTH_TEXT.login.subtitle}</Text>
+          <Text span>{AUTH_TEXT.login.subtitle}</Text>
         </Card.Section>
 
         <Box className={classes.formbox}>
@@ -92,17 +92,19 @@ export default function LoginForm() {
           />
 
           <Text className={classes.registerText}>
-            {AUTH_TEXT.create.message}
+            {AUTH_TEXT.signupPrompt.message}
             <Anchor
               component={Link}
               to="/register"
               className={classes.registerLink}
             >
-              {AUTH_TEXT.create.label}
+              {AUTH_TEXT.signupPrompt.label}
             </Anchor>
           </Text>
 
-          <Text className={classes.demoNote}>{AUTH_TEXT.create.warning}</Text>
+          <Text className={classes.demoNote}>
+            {AUTH_TEXT.signupPrompt.warning}
+          </Text>
         </Box>
       </Card>
     </Box>
