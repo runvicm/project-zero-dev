@@ -25,8 +25,8 @@ export default function LoginForm() {
     },
 
     validate: {
-      username: (value) => (!value ? AUTH_TEXT.login.username.error : null),
-      password: (value) => (!value ? AUTH_TEXT.login.password.error : null),
+      username: (value) => (!value ? AUTH_TEXT.login.error.username : null),
+      password: (value) => (!value ? AUTH_TEXT.login.error.password : null),
     },
   });
 

@@ -23,23 +23,29 @@ export default function RegisterForm() {
 
     // Frontend validation
     validate: (value) => {
-      // Step 1 - Login
+      // Step 1 - Credentials
       if (active === 0) {
         return {
           username: /[A-Z]/.test(value.username)
-            ? 'Usernames must be lowercase only'
+            ? AUTH_TEXT.register.errors.usernameUppercase
             : /^[a-z0-9_]{3,20}$/.test(value.username)
               ? null
-              : '3-20 characters. Lowercase letters, numbers, and underscore only.',
-          password: value.password.length >= 8 ? null : 'At least 8 characters',
+              : AUTH_TEXT.register.errors.usernameFormat,
+          password:
+            value.password.length >= 8
+              ? null
+              : AUTH_TEXT.register.errors.passwordLength,
           password_confirmation:
-            value.password_confirmation !== value.password
-              ? 'Passwords do not match'
-              : null,
+            value.password_confirmation === value.password
+              ? null
+              : AUTH_TEXT.register.errors.passwordMismatch,
         };
       }
-      // Step 2 - Character
-      return { saved: value.saved ? null : 'Confirm you saved it' };
+
+      // Step 2 - Recovery
+      return {
+        saved: value.saved ? null : AUTH_TEXT.register.errors.recoveryNotSaved,
+      };
     },
   });
 
@@ -77,11 +83,13 @@ export default function RegisterForm() {
           <Group grow mt="lg">
             {active > 0 && (
               <Button variant="back" onClick={() => setActive(active - 1)}>
-                Back
+                {AUTH_TEXT.register.buttonLabel.back}
               </Button>
             )}
             <Button onClick={handleNext}>
-              {active === 2 ? 'Create my character' : 'Continue'}
+              {active === 1
+                ? AUTH_TEXT.register.buttonLabel.submit
+                : AUTH_TEXT.register.buttonLabel.next}
             </Button>
           </Group>
         </Box>

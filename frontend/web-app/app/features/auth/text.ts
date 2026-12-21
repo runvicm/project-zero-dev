@@ -6,13 +6,11 @@ export const AUTH_TEXT = {
     username: {
       label: 'Username',
       placeholder: 'Enter your username',
-      error: 'Username is required',
     },
 
     password: {
       label: 'Password',
       placeholder: 'Enter your password',
-      error: 'Password is required',
     },
 
     remember: {
@@ -20,6 +18,11 @@ export const AUTH_TEXT = {
     },
 
     buttonLabel: 'Sign in',
+
+    error: {
+      username: 'Username is required',
+      password: 'Password is required',
+    },
   },
 
   signupPrompt: {
@@ -46,8 +49,22 @@ export const AUTH_TEXT = {
 
     password_confirmation: {
       label: 'Confirm Password',
-      description:
-        '8-20 characters: lowercase letters, numbers, special characters.',
+      description: 'Passwords must match.',
+    },
+
+    buttonLabel: {
+      back: 'Back',
+      next: 'Next',
+      submit: 'Register',
+    },
+
+    errors: {
+      usernameUppercase: 'Usernames must be lowercase only',
+      usernameFormat:
+        '3-20 characters. Lowercase letters, numbers, and underscore only.',
+      passwordLength: 'At least 8 characters',
+      passwordMismatch: 'Passwords do not match',
+      recoveryNotSaved: 'Confirm you saved it',
     },
   },
 };

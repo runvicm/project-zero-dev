@@ -79,8 +79,8 @@ export function StepCredentials({
           label: classes.label,
         }}
         withAsterisk
-        label="Confirm password"
-        description="At least 8 characters."
+        label={AUTH_TEXT.register.password_confirmation.label}
+        description={AUTH_TEXT.register.password_confirmation.description}
         {...form.getInputProps('password_confirmation')}
       />
     </Stack>
