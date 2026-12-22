@@ -17,7 +17,7 @@ export default function RegisterForm() {
       password: '',
       password_confirmation: '',
       // step 2 - Recovery
-      pass_phrase: 'Pass Phrase',
+      pass_phrase: 'wwwwwwww wwwwwwww wwwwwwww',
       saved: false,
     },
 
@@ -78,7 +78,7 @@ export default function RegisterForm() {
           </Stepper>
 
           {active === 0 && <StepCredentials form={form} />}
-          {active === 1 && <StepRecovery />}
+          {active === 1 && <StepRecovery form={form} />}
 
           <Group grow mt="lg">
             {active > 0 && (
