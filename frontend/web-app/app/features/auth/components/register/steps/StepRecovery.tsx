@@ -1,7 +1,16 @@
-import { Alert, Box, Button, Checkbox, Stack, Text } from '@mantine/core';
+import {
+  Alert,
+  Box,
+  Button,
+  Checkbox,
+  Group,
+  Stack,
+  Text,
+} from '@mantine/core';
 import type { UseFormReturnType } from '@mantine/form';
 import type { RegisterProps } from '~/features/auth/types';
 import classes from '../../shared/AuthForm.module.css';
+import PhraseActions from './PhraseActions';
 
 export default function StepRecovery({
   form,
@@ -35,9 +44,9 @@ export default function StepRecovery({
         </Text>
       </Box>
 
-      <Button variant="default" size="xs">
-        Copy phrase
-      </Button>
+      {form.values.pass_phrase && (
+        <PhraseActions phrase={form.values.pass_phrase} />
+      )}
 
       <Alert
         variant="light"
