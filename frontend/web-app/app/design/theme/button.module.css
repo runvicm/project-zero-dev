@@ -53,6 +53,51 @@
   color: var(--primary);
 }
 
+.copy {
+  border: 1px solid var(--secondary);
+  background: transparent;
+  color: var(--secondary);
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: var(--md);
+  cursor: pointer;
+  width: 100%;
+  display: block;
+
+  &:hover {
+    background: var(--secondary-wash);
+  }
+}
+
+.copied {
+  gap: 3px;
+  border: 1px solid var(--success);
+  background: var(--success-wash);
+  color: var(--success);
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: var(--md);
+  cursor: pointer;
+  width: 100%;
+  display: block;
+}
+
+.download {
+  border: 1px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: var(--md);
+  cursor: pointer;
+  width: 100%;
+  display: block;
+
+  &:hover {
+    background: var(--primary-wash);
+  }
+}
+
 /* .primary.ghost {
   background: transparent;
   color: var(--ink);

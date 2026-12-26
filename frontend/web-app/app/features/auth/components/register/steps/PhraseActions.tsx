@@ -13,22 +13,25 @@ export default function PhraseActions({ phrase }: { phrase: string }) {
 
   return (
     <Group gap="xs" grow>
-      <CopyButton value={phrase}>
+      <CopyButton value={phrase} timeout={2000}>
         {({ copied, copy }) => (
           <Button
-            // variant="default"
+            variant={copied ? 'copied' : 'copy'}
             size="xs"
-            color={copied ? 'teal' : 'blue'}
             onClick={copy}
+            leftSection={<IconCopy size={14} />}
           >
-            <IconCopy size={14} />
             {copied ? 'Copied!' : 'Copy phrase'}
           </Button>
         )}
       </CopyButton>
 
-      <Button variant="default" size="xs" onClick={handleDownload}>
-        <IconDownload size={14} />
+      <Button
+        variant="download"
+        size="xs"
+        onClick={handleDownload}
+        leftSection={<IconDownload size={14} />}
+      >
         Download
       </Button>
     </Group>
