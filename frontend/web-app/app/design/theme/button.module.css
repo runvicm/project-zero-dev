@@ -70,7 +70,6 @@
 }
 
 .copied {
-  gap: 3px;
   border: 1px solid var(--success);
   background: var(--success-wash);
   color: var(--success);

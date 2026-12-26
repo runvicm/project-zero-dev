@@ -50,14 +50,8 @@ export function StepCredentials({
         <Progress
           size="xs"
           color={color}
-          value={value.length > 0 ? 100 : 0}
           transitionDuration={0}
-        />
-        <Progress
-          size="xs"
-          color={color}
-          transitionDuration={0}
-          value={strength < 30 ? 0 : 100}
+          value={value.length >= 8 ? 100 : 0}
         />
         <Progress
           size="xs"
@@ -69,7 +63,13 @@ export function StepCredentials({
           size="xs"
           color={color}
           transitionDuration={0}
-          value={strength < 70 ? 0 : 100}
+          value={strength < 75 ? 0 : 100}
+        />
+        <Progress
+          size="xs"
+          color={color}
+          transitionDuration={0}
+          value={strength < 100 ? 0 : 100}
         />
       </Group>
 
